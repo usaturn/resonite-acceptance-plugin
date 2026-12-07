@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "resonite-acceptance-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "resonite-acceptance-plugin: a ResoLoop plugin.",
   "resoloop": { "minVersion": "0.2.0" },
   "commands": [
