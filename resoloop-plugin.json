@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "name": "resonite-acceptance-plugin",
+  "version": "0.1.0",
+  "description": "resonite-acceptance-plugin: a ResoLoop plugin.",
+  "resoloop": { "minVersion": "0.2.0" },
+  "commands": [
+    {
+      "name": "resonite-acceptance-plugin",
+      "description": "Prints a greeting and the arguments it received.",
+      "program": "./bin/plugin-command"
+    }
+  ],
+  "skills": [
+    { "name": "acceptance-plugin", "path": "skills/plugin-guide" }
+  ],
+  "recipes": [
+    {
+      "name": "card",
+      "path": "recipes/card.json",
+      "prototype": "card",
+      "purpose": "A Slot with a RectTransform and a Text.",
+      "parameters": { "key": "Unique stable key prefix (also the default Slot name)." }
+    }
+  ]
+}
